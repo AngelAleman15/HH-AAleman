@@ -1,0 +1,318 @@
+*{
+    font-family: Arial, sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    user-select: none;
+}
+
+.header{
+    z-index: 1;
+    position:sticky;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f8f8f8;
+    padding: 0px 20px;
+    border-bottom: 1px solid #eee;
+    overflow: visible;
+}
+
+.menutoggle:hover{
+    cursor: pointer;
+    background-color: #CCCCCC;
+    border-radius: 10px;
+}
+
+.menutoggle.active {
+    background-color: #CCCCCC;
+    border-radius: 10px;
+}
+
+/* Menú desplegable */
+.dropdown-menu {
+    position: absolute;
+    top: 50px;
+    right: 0;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    min-width: 200px;
+    z-index: 1000;
+    display: none;
+    padding: 10px 0;
+}
+
+.dropdown-menu.show {
+    display: block;
+}
+
+.dropdown-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: #333;
+    border: none;
+    background: none;
+    width: 100%;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.dropdown-item:hover {
+    background-color: #f5f5f5;
+}
+
+.dropdown-item img {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+.dropdown-divider {
+    height: 1px;
+    background-color: #eee;
+    margin: 5px 0;
+}
+
+.logo img{
+    width: 135px;
+    height: 45px;
+}
+
+.menu{
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.menu ul{
+    display: flex;
+    list-style: none;
+}
+
+.menu li{
+    margin-left: 20px;
+    position: relative;
+}
+
+.menu-toggle-container {
+    position: relative;
+}
+
+.menu li img{
+    width: 35px;
+    height: 35px;
+}
+
+.navbar-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 20px;
+    background-color: #f1f1f1;
+    width: auto;
+    height: 50vh;
+    border-bottom: 1px solid #eee;
+    background-image: url('/img/fondito.jpg');
+}
+
+.quote {
+    color: #eee;
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.inputnav{
+    padding: 9px 10px;
+    border-radius: 5px;
+    border: 1px solid transparent;
+    text-align: left;
+}
+
+.inputnav::placeholder {
+    color: rgba(0, 0, 0, 0.641);
+    text-align: left;
+}
+
+.inputnav:focus{
+    outline: none;
+    border: 1px solid #4a573b;
+}
+
+.btnnav{
+    color:white;
+    background-color: rgba(0, 0, 0, 0.755);
+    border: none;
+    border-radius: 5px;
+    padding: 8.5px;
+    margin-left: 10px;
+}
+
+.btnnav:hover{
+    background-color: black;
+    cursor: pointer;
+    transform: scale(1.02);
+}
+
+.btnnav:active{
+    transform: scale(0.98);
+}
+
+.cardscontainer{
+    padding: 5px 15px;
+    gap: 30px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    margin-bottom: 10px;
+    margin-top: 15px;
+}
+
+.card{
+    min-height: 300px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 10px 10px 10px;
+    border-radius: 5px;
+    border: 1px solid transparent;
+    background-color: #8CA764;
+    backdrop-filter: blur(10px);
+}
+
+.cardimg{
+    width: 85%;
+    height: 150px;
+    background-color: #eee;
+    border-radius: 5px;
+    margin-bottom: 8px;
+}
+
+.cardimg img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.cardfooter {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     width: 100%;
+}
+
+.cardtitle{
+    color: rgba(0, 0, 0, 0.755);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.carddescription{
+    color: rgba(0, 0, 0, 0.755);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.sellerinfo{
+    padding: 25px 10px 0px 5px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+}
+
+.usercontainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile{
+    width: 35px;
+    height: 35px;
+    background-color: #ccc;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.name{
+    top: 15px;
+    color: rgba(0, 0, 0, 0.755);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.stars{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+}
+
+.stars img{
+    width: 15px;
+    height: 15px;
+}
+
+.btncontact{
+    color: white;
+    background-color: rgba(0, 0, 0, 0.755);
+    padding: 8px 8px;
+    border-radius: 5px;
+    border: none;
+    margin: 25px 10px 0px 5px;
+}
+
+.btncontact:hover{
+    background-color: black;
+    cursor: pointer;
+    transform: scale(1.02);
+}
+
+.btncontact:active{
+    transform: scale(0.98);
+}
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #f8f8f8;
+    border-top: 1px solid #eee;
+}
+
+.socialcontainer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social img{
+    width: 25px;
+    height: 25px;
+}
+
+.footerinfo{
+    color: rgba(0, 0, 0, 0.641);
+    font-size: 12px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
